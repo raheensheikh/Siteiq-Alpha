@@ -1,1 +1,19 @@
-git add .gitignore
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Caches
+.cache/
+node_modules/.cache/
+
+# Editor / OS
+.history/
+.DS_Store
+*.log
+
+# Env
+.env
+.env.local

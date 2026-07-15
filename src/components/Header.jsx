@@ -3,17 +3,33 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars, faBell, faAngleDown } from "@fortawesome/free-solid-svg-icons";
 import { images } from "../assets/images";
 
-const Header = ({ toggleSidebar }) => {
+const Header = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const [isNotificationOpen, setIsNotificationOpen] = useState(false); 
   const dropdownRef = useRef(null);
-
+  const notificationRef = useRef(null);
   const toggleDropdown = () => {
     setIsDropdownOpen(!isDropdownOpen);
+    if (isNotificationOpen) setIsNotificationOpen(false);
+  };
+  const toggleSidebar = () => {
+    document.querySelector(".aside").classList.toggle("active");
+  };
+
+  const toggleNotification = () => {
+    setIsNotificationOpen(!isNotificationOpen);
+    if (isDropdownOpen) setIsDropdownOpen(false);
   };
 
   const handleClickOutside = (event) => {
     if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
       setIsDropdownOpen(false);
+    }
+    if (
+      notificationRef.current &&
+      !notificationRef.current.contains(event.target)
+    ) {
+      setIsNotificationOpen(false);
     }
   };
 
@@ -43,26 +59,61 @@ const Header = ({ toggleSidebar }) => {
             <img src={images.searchIcon} alt="Search" width={20} height={20} />
           </div>
         </div>
-        {/* Menu Button */}
-
         <div
           className="header_right"
-          style={{ display: "flex", alignItems: "center", gap: "20px" }}
         >
           {/* Notification */}
-          <div className="notifyNumber" style={{ cursor: "pointer" }}>
-            <FontAwesomeIcon icon={faBell} />
+          <div className="notification-wrapper" ref={notificationRef}>
+            <div
+              className="notifyNumber"
+              style={{ cursor: "pointer" }}
+              onClick={toggleNotification}
+            >
+              <FontAwesomeIcon icon={faBell} />
+            </div>
+            {isNotificationOpen && (
+              <div className="notification-modal">
+                <div className="notification-header">
+                  <p>Notification</p>
+                </div>
+                <div className="notification-list">
+                  <div className="notification-item">
+                    <h5>Blandit nisi rhoncus etiam mollis</h5>
+                    <p>
+                      Lorem ultrices ad lectus conubia cubilia magnis faucibus
+                      gravida
+                    </p>
+                    <span>12 May, 2025</span>
+                  </div>
+                  <div className="notification-item">
+                    <h5>Lorem ipsum dolor sit amet consectetur</h5>
+                    <p>adipiscing elit aliquet tortor purus</p>
+                    <span>24 Feb, 2025</span>
+                  </div>
+                  <div className="notification-item">
+                    <h5>Edit your information in a swipe</h5>
+                    <p>
+                      Lorem ultrices ad lectus conubia cubilia magnis faucibus
+                      gravida
+                    </p>
+                    <span>04 Jan, 2025</span>
+                  </div>
+                  <div className="notification-item">
+                    <h5>Edit your information in a swipe</h5>
+                    <p>
+                      Lorem ultrices ad lectus conubia cubilia magnis faucibus
+                      gravida
+                    </p>
+                    <span>04 Jan, 2025</span>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
           {/* User Profile */}
           <div
             className="userProfile"
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: "10px",
-              position: "relative",
-              cursor: "pointer",
-            }}
+           
             ref={dropdownRef}
             onClick={toggleDropdown}
           >
@@ -108,11 +159,15 @@ const Header = ({ toggleSidebar }) => {
                   }}
                   className="d_flex"
                 >
-                  <img src={images.headerIcon1} alt="My Profile Icon" className="headerIcon" />
+                  <img
+                    src={images.headerIcon1}
+                    alt="My Profile Icon"
+                    className="headerIcon"
+                  />
                   My Profile
                 </a>
                 <a
-                  href="/profile"
+                  href="/settings"
                   style={{
                     padding: "10px 15px",
                     textDecoration: "none",
@@ -120,10 +175,14 @@ const Header = ({ toggleSidebar }) => {
                   }}
                   className="d_flex"
                 >
-                  <img src={images.headerIcon2} alt="Change Password Icon" className="headerIcon" />
+                  <img
+                    src={images.headerIcon2}
+                    alt="Change Password Icon"
+                    className="headerIcon"
+                  />
                   Change Password
                 </a>
-                 <a
+                <a
                   href="/logout"
                   style={{
                     padding: "10px 15px",
@@ -131,23 +190,13 @@ const Header = ({ toggleSidebar }) => {
                   }}
                   className="d_flex"
                 >
-                  <img src={images.headerIcon3} alt="Logout Icon" className="headerIcon" />
+                  <img
+                    src={images.headerIcon3}
+                    alt="Logout Icon"
+                    className="headerIcon"
+                  />
                   Logout
                 </a>
-                {/* <button
-                  onClick={() => alert("Logged out")}
-                  style={{
-                    width: "100%",
-                    padding: "10px 15px",
-                    background: "none",
-                    border: "none",
-                    textAlign: "left",
-                    cursor: "pointer",
-                    color: "#333",
-                  }}
-                >
-                  Logout
-                </button> */}
               </div>
             )}
           </div>

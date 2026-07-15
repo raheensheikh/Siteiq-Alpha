@@ -9,7 +9,7 @@ const BackBtn = () => {
   return (
     <button
       onClick={() => navigate(-1)}
-      className="cta backBtn" // Bootstrap button (optional)
+      className="cta backBtn"
     >
       <FontAwesomeIcon icon={faArrowLeft} />
     </button>

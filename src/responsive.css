@@ -1,0 +1,1561 @@
+@media only screen and (max-width: 1600px) {
+  .aside {
+    width: 230px;
+  }
+  .new-template-page .sectionsWrapperX9 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .contentBody {
+    width: calc(100% - 230px);
+    padding: 20px;
+  }
+  .header__content {
+    width: calc(100% - 230px);
+  }
+  /* .leftCol img {
+    height: 450px;
+    width: 400px;
+  } */
+  .settings-nav-container .nav-pills .nav-link {
+    height: 60px;
+  }
+  .notification-toggle-wrapper {
+    height: 60px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .pending-report-shell {
+    padding: 20px;
+  }
+  .new-template-page .sectionsWrapperX9 {
+    gap: 18px;
+  }
+  .pending-report-grid {
+    grid-template-columns: 310px minmax(0, 1fr);
+    gap: 20px;
+  }
+  .pending-report-map {
+    height: 220px;
+  }
+  .pending-report-panels {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.1fr) minmax(
+        230px,
+        0.85fr
+      );
+  }
+  .pending-report-card,
+  .need-review-card {
+    padding: 16px 14px;
+  }
+}
+
+@media (max-width: 1140px) {
+  .pending-report-shell {
+    padding: 18px;
+  }
+  .new-template-page .sectionsWrapperX9 {
+    gap: 16px;
+  }
+  .pending-report-grid {
+    grid-template-columns: 1fr;
+  }
+  .pending-report-sidebar {
+    border-right: 0;
+    border-bottom: 2px solid rgba(27, 68, 113, 0.25);
+    padding-right: 0;
+    padding-bottom: 20px;
+  }
+  .pending-report-item-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .pending-report-item {
+    min-height: 100%;
+  }
+  .pending-report-actions {
+    justify-content: flex-start;
+  }
+  .need-review-panels.is-submit-mode,
+  .pending-report-panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 991px) {
+  .pending-report-shell {
+    border-radius: 20px;
+    padding: 16px;
+  }
+  .pending-report-meta {
+    gap: 12px;
+  }
+  .pending-report-top-button {
+    min-width: 132px;
+    height: 46px;
+    font-size: 16px;
+  }
+  .pending-report-map {
+    height: 190px;
+  }
+  .pending-report-marker.is-active {
+    transform: translate(-50%, -100%) scale(1.3);
+  }
+  .pending-report-item-copy p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  .pending-report-item-copy p strong {
+    font-size: 14px;
+  }
+  .need-review-card-top h3 {
+    max-width: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .pending-report-shell {
+    padding: 14px;
+  }
+  .pending-report-item-list {
+    grid-template-columns: 1fr;
+  }
+  .pending-report-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .pending-report-top-button {
+    width: 100%;
+  }
+  .pending-report-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .pending-report-sidebar h1 {
+    font-size: 22px;
+  }
+  .pending-report-sidebar h2,
+  .need-review-card-heading h4,
+  .need-review-evidence h5,
+  .pending-report-card-header h3 {
+    font-size: 17px;
+  }
+  .pending-report-map {
+    height: 170px;
+  }
+  .pending-report-evidence-grid,
+  .need-review-evidence-grid {
+    gap: 8px;
+  }
+  .pending-report-evidence-tile,
+  .pending-report-upload-tile,
+  .need-review-evidence-tile {
+    width: 60px;
+    height: 60px;
+  }
+  .need-review-card--comments textarea {
+    min-height: 220px;
+  }
+  .finalize-review-actions {
+    flex-direction: column;
+  }
+  .finalize-review-secondary,
+  .finalize-review-primary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 575px) {
+  .pending-report-shell {
+    padding: 12px;
+    border-radius: 16px;
+  }
+  .pending-report-sidebar h1 {
+    font-size: 20px;
+  }
+  .pending-report-meta-item,
+  .need-review-card-heading span,
+  .need-review-urgency,
+  .finalize-review-summary-row,
+  .finalize-review-copy {
+    font-size: 14px;
+  }
+  .pending-report-map {
+    height: 150px;
+    border-radius: 14px;
+  }
+  .pending-report-card,
+  .need-review-card {
+    padding: 14px 12px;
+  }
+  .pending-report-status-pill,
+  .pending-report-status-option,
+  .need-review-status-chip,
+  .need-review-responsible-pill {
+    width: 100%;
+    min-width: 0;
+  }
+  .need-review-card-top,
+  .need-review-card-heading,
+  .finalize-review-summary-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .finalize-review-summary-row strong {
+    text-align: left;
+  }
+}
+
+@media (max-width: 1280px) {
+  .engineer-tabs-sec .tabs {
+    gap: 18px;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scrollbar-width: none;
+  }
+  .engineer-tabs-sec .tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .engineer-tabs-sec .tab {
+    flex: 0 0 auto;
+    min-width: 220px;
+    font-size: 20px;
+    padding: 12px 4px;
+  }
+  .engineer-tabs-sec .custom-pm-table {
+    min-width: 820px;
+  }
+  .inspection-template-header {
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+  }
+  .inspection-template-header .cta {
+    width: auto;
+  }
+  .inspection-templates-wrap .structural-cold-box {
+    height: 100%;
+  }
+  .inspection-templates-wrap span.structural-itmes {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .new-template-page .templateWrapX9 {
+    max-width: 100%;
+    margin: 0;
+  }
+  .new-template-page .templateHeaderX9 {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .new-template-page .templateHeaderX9 h4 {
+    width: auto;
+    flex: 1 1 100%;
+    text-align: left;
+  }
+  .new-template-page .templateHeaderX9 .cta {
+    width: auto;
+  }
+  .new-template-page .lineRowX9 {
+    background: #fbfdff;
+    border: 1px solid #d5e0f0;
+    border-radius: 18px;
+    padding: 12px;
+  }
+  .new-template-page .lineRowX9 > .refWrapperX9--reference,
+  .new-template-page .lineRowX9 > .referenceFieldCellX9 {
+    flex: 1 1 calc(50% - 32px);
+    min-width: 240px;
+  }
+  .new-template-page .lineRowX9 > .structural-sec-icon {
+    margin-left: auto;
+  }
+  .pending-report-shell {
+    padding: 18px;
+  }
+  .pending-report-grid {
+    gap: 18px;
+  }
+  .pending-report-map {
+    height: 210px;
+  }
+  .pending-report-panels {
+    gap: 14px;
+  }
+  .pending-report-card-header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .structural-itmes img {
+    max-width: 20px;
+  }
+}
+
+@media (max-width: 991px) {
+  .engineer-page .pm-container {
+    overflow: hidden;
+  }
+  .new-template-page .sectionsWrapperX9 {
+    gap: 14px;
+  }
+  .engineer-tabs-sec .tabs {
+    gap: 12px;
+    padding-top: 12px;
+  }
+  .engineer-tabs-sec .tab {
+    min-width: 190px;
+    font-size: 18px;
+  }
+  .engineer-tabs-sec .custom-pm-table {
+    min-width: 720px;
+  }
+  .inspection-template-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .inspection-template-header .cta {
+    width: 100%;
+  }
+  .inspection-templates-wrap .structural-cold-box span {
+    gap: 10px;
+  }
+  .inspection-templates-wrap .structural-sec-icon {
+    margin-left: auto;
+  }
+  .inspection-templates-wrap span.structural-itmes p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+  }
+  .new-template-page .templateHeaderX9 {
+    align-items: stretch;
+  }
+  .new-template-page .templateHeaderX9 .cta {
+    width: 100%;
+  }
+  .new-template-page .tableHeaderX9 {
+    display: none;
+  }
+  .new-template-page .lineItemsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .new-template-page .lineRowX9 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-bottom: 0;
+    padding: 14px;
+  }
+  .new-template-page .lineRowX9 .lineNumberX9 {
+    width: 40px !important;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+  .new-template-page .lineRowX9 [data-field-label] {
+    min-height: 60px;
+    height: auto;
+    padding: 10px 14px;
+    align-items: flex-start;
+    flex-direction: column;
+    border-radius: 0px;
+  }
+  .new-template-page .lineRowX9 [data-field-label]::before {
+    content: attr(data-field-label);
+    color: #7e8a9d;
+    font-size: 11px;
+    font-family: "Inter-SemiBold";
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .new-template-page .lineRowX9 > .referenceFieldCellX9,
+  .new-template-page .lineRowX9 > .refWrapperX9--reference {
+    min-width: 0;
+    width: 100%;
+  }
+  .new-template-page .lineRowX9 > .structural-sec-icon {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .new-template-page .add-new-sec-box {
+    padding: 36px 20px;
+  }
+  .pending-report-shell {
+    padding: 16px;
+    border-radius: 20px;
+  }
+  .pending-report-actions {
+    flex-wrap: wrap;
+  }
+  .pending-report-card-header,
+  .need-review-card-top,
+  .need-review-card-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .pending-report-priority-pill {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .engineer-tabs-sec .tab {
+    min-width: 170px;
+    font-size: 16px;
+  }
+  .new-template-page .sectionsWrapperX9 {
+    gap: 12px;
+  }
+  .engineer-tabs-sec .custom-pm-table {
+    min-width: 640px;
+  }
+  .inspection-templates-wrap .structural-cold-box {
+    padding: 16px 14px;
+  }
+  .inspection-templates-wrap span.structural-itmes {
+    font-size: 15px;
+  }
+  .inspection-templates-wrap .structural-cold-box h4 {
+    padding-top: 20px;
+    font-size: 14px;
+  }
+  .new-template-page .templateHeaderX9 h4 {
+    font-size: 22px;
+  }
+  .new-template-page .sectionCardX9 {
+    padding: 20px 16px;
+  }
+  .new-template-page .sectionTitleInputX9,
+  .new-template-page .templateTitleInputX9 {
+    font-size: 16px;
+  }
+  .new-template-page .addLineX9 {
+    font-size: 18px;
+    margin-top: 24px;
+  }
+  .new-template-page .add-new-sec-box {
+    padding: 28px 16px;
+  }
+  .new-template-page .refTagX9 {
+    max-width: 100%;
+    padding-right: 36px;
+  }
+  .pending-report-shell {
+    padding: 14px;
+    border-radius: 16px;
+  }
+  .pending-report-map {
+    height: 170px;
+  }
+  .pending-report-marker.is-active {
+    transform: translate(-50%, -100%) scale(1.2);
+  }
+}
+
+@media (max-width: 575px) {
+  .engineer-tabs-sec .tab {
+    min-width: 150px;
+    font-size: 15px;
+  }
+  .new-template-page .sectionsWrapperX9 {
+    gap: 10px;
+  }
+  .inspection-template-header .heading,
+  .new-template-page .templateHeaderX9 h4 {
+    font-size: 20px;
+  }
+  .inspection-templates-wrap .structural-sec-icon {
+    margin-left: 0;
+  }
+  .inspection-templates-wrap span.structural-itmes {
+    gap: 10px;
+  }
+  .new-template-page .lineRowX9 {
+    padding: 12px;
+  }
+  .new-template-page .lineRowX9 .lineNumberX9 {
+    width: 50px;
+  }
+  .new-template-page .lineRowX9 [data-field-label] {
+    padding: 10px 12px;
+  }
+  .pending-report-map {
+    height: 150px;
+  }
+  .pending-report-meta-item {
+    font-size: 14px;
+  }
+  .project-details-section-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .refWrapperX9--reference input {
+    font-size: 14px;
+  }
+  .new-template-page .addLineX9 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 991px) {
+  .project-details-main-col {
+    padding-right: 12px !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid #d6e1ef;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+  .project-details-page .border-left {
+    border-left: 0 !important;
+    padding-left: 12px !important;
+  }
+  .project-details-card-grid {
+    gap: 16px;
+  }
+  .stakeholderCard,
+  .appointmentCard {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .projectActions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin: 12px 0 16px;
+  }
+  .project-details-page .allClients {
+    gap: 14px;
+  }
+  .project-details-page .personCard,
+  .stakeholderCard,
+  .appointmentCard {
+    width: 100%;
+    max-width: 100%;
+  }
+  .appointmentCard-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .appointmentActions {
+    width: 100%;
+    flex-direction: row;
+  }
+  .appointmentBtn {
+    width: 100%;
+  }
+}
+@media (max-width: 1440px) {
+  .header__content {
+    height: 90px;
+  }
+  .title {
+    font-size: 18px;
+  }
+  .pdfCard img {
+    height: 50px;
+  }
+  .pdfsWrapper {
+    height: 150px;
+  }
+  .settings-nav-container .nav-pills .nav-link {
+    height: 55px;
+  }
+  .notification-toggle-wrapper {
+    height: 55px;
+  }
+  .profile-content .heading2 {
+    font-size: 20px;
+  }
+  .pdfIcon {
+    width: 170px;
+    height: 130px;
+  }
+  .reportBox .cta {
+    width: 45%;
+  }
+}
+@media (max-width: 1366px) {
+  .authLogo {
+    width: 275px;
+    height: 340px;
+  }
+  .aside {
+    width: 200px;
+  }
+  .header__content {
+    width: calc(100% - 200px);
+  }
+  .contentBody {
+    width: calc(100% - 200px);
+  }
+  .nav__links li a {
+    font-size: 14px;
+  }
+  .asideLogo img {
+    width: 85px;
+  }
+  .employeeImageMain div {
+    width: 100px;
+    height: 100px;
+  }
+  .settings-content-container .content-title {
+    font-size: 18px;
+  }
+  .employeeDetailsLeft {
+    gap: 5px !important;
+    justify-content: flex-start;
+  }
+  .employeeImageMain h6 {
+    font-size: 16px;
+  }
+  .structural-cold-box h4 {
+    padding: 30px 0 0;
+  }
+  .inspection-templates-wrap .structural-cold-box {
+    height: auto;
+  }
+  .engineer-tabs-sec .tabs {
+    padding-bottom: 2px !important;
+  }
+}
+
+@media (max-width: 1280px) {
+  .authLogo {
+    width: 220px;
+    height: 280px;
+  }
+  .employeeImageMain div {
+    width: 85px;
+    height: 85px;
+  }
+  .settings-nav-container .nav-pills .nav-link {
+    height: 50px;
+    font-size: 16px;
+  }
+  .notification-toggle-wrapper {
+    height: 50px;
+  }
+}
+@media (max-width: 1200px) {
+  .authForm {
+    background: #edf3fb;
+    width: 100%;
+  }
+  .aside {
+    width: 200px;
+  }
+  .header__content {
+    width: calc(100% - 200px);
+  }
+  /* .nav__links {
+    padding: 0;
+  } */
+  .nav__links li img {
+    width: 20px;
+  }
+  .asideText {
+    font-size: 14px;
+  }
+  .contentBody {
+    width: calc(100% - 200px);
+  }
+  .loginField input {
+    font-size: 16px;
+  }
+  .footer-links {
+    font-size: 18px;
+  }
+  .otp-inputs {
+    gap: 5px;
+  }
+  .heading2 {
+    font-size: 20px;
+  }
+  .employeeDetailsInfoMain div {
+    gap: 10px;
+    justify-content: flex-start;
+  }
+  .deleteButton {
+    width: 40px;
+    height: 40px;
+  }
+  .structural-cold-box h3 {
+    font-size: 16px;
+  }
+  .structural-cold-box h4 {
+    font-size: 14px;
+  }
+  .structural-cold-box h4 {
+    padding: 20px 0 0;
+  }
+  .structural-itmes p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1140px) {
+  .aside.active {
+    z-index: 111;
+    left: 0;
+    width: 230px;
+  }
+  .nav__links li .active {
+    padding-left: 5px;
+  }
+  .menuSect {
+    display: flex;
+  }
+  .header__content {
+    width: calc(100% - 85px);
+    height: 75px;
+  }
+  .searchField {
+    width: 350px;
+    height: 40px;
+  }
+  .header_right button {
+    width: 40px;
+    height: 40px;
+  }
+  .aside {
+    width: 85px;
+    padding: 5px !important;
+  }
+  .nav__links li a {
+    justify-content: center;
+  }
+  .contentBody {
+    width: calc(100% - 85px);
+    padding: 15px;
+  }
+  .aside .all_navLinks li a .icons {
+    display: block;
+  }
+  .aside .all_navLinks li a span {
+    display: none;
+  }
+  .aside.active .all_navLinks li a span {
+    display: block !important;
+  }
+  .aside .all_navLinks li a {
+    padding-left: 15px;
+  }
+  .aside.active .menuclose {
+    display: block;
+  }
+  .asideText {
+    display: none;
+  }
+  .aside.active .menuclose {
+    display: block;
+  }
+  .aside.active .asideText {
+    display: block;
+  }
+  /* .nav__links li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  } */
+  .aside.active .nav__links li {
+    justify-content: flex-start;
+  }
+  .asideLogo img {
+    width: 55px;
+  }
+  .asideLogo {
+    justify-content: center;
+    margin: 0 auto !important;
+  }
+  .aside.active .asideLogo img {
+    width: 100px;
+  }
+  .nav__links li a {
+    /* justify-content: center; */
+    padding-left: 10px;
+  }
+  .nav-main {
+    justify-content: center;
+    gap: 8px;
+  }
+  .dropdown-icon {
+    margin-left: 4px;
+    width: 10px;
+  }
+  .aside.active .nav-main {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  .title {
+    font-size: 18px;
+  }
+  .teamButton {
+    width: calc(100% - 40px) !important;
+  }
+  .logImage img {
+    width: 35px !important;
+  }
+  .logoutCard .cta {
+    height: 45px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 1025px) {
+  .title {
+    font-size: 16px;
+  }
+  .title2 {
+    font-size: 16px;
+  }
+  .logImage {
+    width: 100px;
+    height: 100px;
+  }
+  .banner-img {
+    height: 150px;
+  }
+  .profileWrapper .profile-pic-container {
+    width: 100px;
+    height: 100px;
+  }
+  .detail-label {
+    font-size: 18px;
+  }
+  .profileWrapper hr {
+    margin: 10px 0px !important;
+  }
+  .pdfIcon {
+    height: 100px;
+  }
+  .reportBox .cta {
+    height: 40px;
+    font-size: 14px;
+  }
+  .reportBox .heading5 {
+    font-size: 18px;
+  }
+  .evidence img {
+    width: 60px;
+    height: 60px;
+  }
+  .voiceEvidence {
+    width: 60px;
+    height: 60px;
+  }
+  .voiceEvidence img {
+    max-width: 20px;
+  }
+}
+@media (max-width: 992px) {
+  .authLink {
+    font-size: 16px;
+  }
+
+  .link {
+    font-size: 16px;
+  }
+  .checkInput label {
+    font-size: 16px;
+  }
+  .authLogo {
+    width: 160px;
+    height: 200px;
+  }
+  .authHeading {
+    font-size: 28px;
+  }
+  .cta {
+    font-size: 18px;
+    height: 50px;
+  }
+  .checkInput input {
+    width: 20px;
+    height: 20px;
+  }
+  .loginField input {
+    height: 50px;
+  }
+  .loginField label {
+    font-size: 16px;
+  }
+  .loginField textarea {
+    font-size: 16px;
+  }
+  .loginField select {
+    font-size: 16px;
+    height: 50px;
+  }
+  .otp-inputs input {
+    height: 50px;
+    width: 50px;
+  }
+  .mainWrapper {
+    border-radius: 12px;
+    padding: 15px;
+  }
+  .title {
+    font-size: 18px;
+  }
+  .employeeDetailsInfoMain {
+    width: 80%;
+  }
+  .employeeDetailsInfoMain div {
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .statCard {
+    width: 40%;
+  }
+  .settings-nav-container .nav-pills .nav-link {
+    height: 45px;
+    font-size: 16px;
+  }
+  .notification-toggle-wrapper {
+    height: 45px;
+  }
+  .profile-content .para {
+    font-size: 14px;
+  }
+  .detail-label {
+    font-size: 14px;
+  }
+  .profile-content .heading2 {
+    font-size: 16px;
+  }
+  .banner-img {
+    height: 130px;
+  }
+}
+@media (max-width: 910px) {
+  .footer-links {
+    font-size: 16px;
+  }
+  .menuSect {
+    height: 38px;
+    width: 38px;
+    font-size: 16px;
+  }
+  .notifyNumber {
+    height: 38px;
+    width: 38px;
+    font-size: 18px;
+  }
+  .userProfile img {
+    width: 38px;
+    height: 38px;
+  }
+  .notifyNumber:before {
+    top: 10px;
+    right: 10px;
+  }
+  .searchField {
+    width: 300px;
+    height: 38px;
+  }
+  .heading {
+    font-size: 22px;
+  }
+  .structural-sec-icon a img {
+    max-width: 12px;
+  }
+  .structural-sec-icon button img {
+    max-width: 12px;
+  }
+  .custom-pm-table thead th {
+    font-size: 16px;
+  }
+  .pm-row td {
+    font-size: 14px !important;
+  }
+  .pm-container .cta {
+    font-size: 14px;
+    height: 40px !important;
+  }
+  .btn-cta-open {
+    font-size: 14px;
+    height: 40px !important;
+  }
+  .btn-cta-closed {
+    font-size: 14px;
+    height: 40px !important;
+  }
+  .actionBtn {
+    width: 40px;
+    height: 40px;
+  }
+  .actionBtn img {
+    width: 18px;
+  }
+  .backBtn {
+    width: 45px !important;
+    height: 45px !important;
+  }
+  .personInfo .para {
+    font-size: 14px;
+  }
+  .personInfo h4 {
+    font-size: 16px;
+  }
+  .personCard {
+    height: 235px;
+  }
+  .taskDetailsInfo .heading2 {
+    font-size: 18px;
+  }
+  .taskDetailsWrapper .d_flex .cta {
+    width: 50% !important;
+  }
+  .title-input {
+    font-size: 22px;
+  }
+  .profileWrapper .profile-pic-container {
+    width: 85px;
+    height: 85px;
+  }
+  .editProfileSec .profile-pic-container .imageUpload {
+    width: 30px;
+    height: 30px;
+    right: 0px;
+    bottom: 2px;
+  }
+}
+/* Making it responsive for smaller screens */
+@media (max-width: 768px) {
+  .backBtn {
+    width: 35px !important;
+    height: 35px !important;
+    padding: 8px;
+    font-size: 15px !important;
+  }
+  .cta {
+    font-size: 18px;
+  }
+  .about-section {
+    padding-left: 0px;
+  }
+  .reportBox .cta {
+    width: fit-content;
+    padding: 0px 20px;
+  }
+}
+@media (max-width: 767px) {
+  .authWrapper {
+    height: 100%;
+  }
+  .authLogo {
+    width: 100px;
+    height: 125px;
+  }
+  .authForm {
+    padding: 20px;
+  }
+  .rightCol {
+    padding: 15px 0px;
+    height: 100vh;
+    align-items: start;
+  }
+  .backBtn {
+    width: 45px !important;
+    height: 45px !important;
+  }
+  .leftCol {
+    height: 150px;
+  }
+  .authHeading {
+    font-size: 24px;
+  }
+  .profile-img-main {
+    width: 130px;
+    height: 130px;
+  }
+  .imageUpload {
+    width: 40px;
+    right: 40px;
+  }
+  .aside {
+    width: 100px;
+    left: -150px;
+    z-index: 1;
+  }
+  .header__content {
+    width: 100%;
+  }
+  .contentBody {
+    width: 100%;
+    padding: 10px;
+  }
+  .userProfile {
+    gap: 10px;
+  }
+  .searchField {
+    width: 100%;
+  }
+  .chatHeader {
+    font-size: 20px;
+  }
+  .msgAvatar {
+    width: 45px;
+    height: 45px;
+  }
+  .chatBody {
+    padding: 20px;
+  }
+  .msgBox {
+    padding: 15px;
+  }
+  .employeeDetailsLeft {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .employeeDetailsInfoMain div {
+    padding: 10px;
+  }
+  .employeeDetailsInfoMain {
+    width: 100%;
+  }
+  .employeeDetailsInfoMain div img {
+    width: 90px;
+  }
+  .historyManagement_wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .title-input {
+    font-size: 20px;
+  }
+  .editable-box {
+    padding: 15px;
+  }
+  .pdfCard img {
+    height: 35px;
+  }
+  .pdfsWrapper {
+    height: 120px;
+  }
+  .profileWrapper hr {
+    margin: 5px 0px !important;
+  }
+  .editProfileSec .profile-content {
+    padding-top: 1rem;
+  }
+  .editProfileSec .imageUpload img {
+    width: 12px;
+  }
+  .pending-report-marker.is-failed img {
+    width: 36px;
+  }
+  .pending-report-marker.is-pass img,
+  .pending-report-marker.is-na img {
+    width: 22px;
+  }
+  .downloadLink img {
+    width: 22px !important;
+    height: 22px !important;
+  }
+}
+@media (max-width: 576px) {
+  .upload-box {
+    height: 120px;
+  }
+  .upload-box svg {
+    width: 30px;
+    height: 30px;
+  }
+  .file-preview {
+    width: 85px;
+    height: 85px;
+  }
+  .remove-btn {
+    width: 25px;
+    height: 25px;
+  }
+  .otp-inputs input {
+    height: 45px;
+    width: 45px;
+  }
+  .searchField input {
+    font-size: 14px;
+  }
+  .header__content {
+    padding: 10px;
+  }
+  .userProfile .name {
+    display: none;
+  }
+  .userProfile {
+    gap: 2px;
+    padding: 0px;
+  }
+  .notification-modal {
+    right: -50px;
+  }
+  .searchField {
+    margin-right: 10px;
+  }
+  .searchField img {
+    width: 16px;
+    height: 15px;
+  }
+  .heading {
+    font-size: 20px;
+  }
+  .modal-content {
+    padding: 15px;
+  }
+  .modal-title {
+    font-size: 22px !important;
+  }
+  .personCard {
+    width: 170px;
+  }
+  .need-review-card-top h3 {
+    font-size: 14px;
+  }
+  .need-review-responsible-pill {
+    font-size: 14px;
+    text-align: center;
+  }
+  .need-review-status-chip {
+    font-size: 14px;
+  }
+  .pending-report-sidebar h2,
+  .need-review-card-heading h4,
+  .need-review-evidence h5,
+  .pending-report-card-header h3 {
+    font-size: 16px;
+  }
+  .pending-report-top-button {
+    height: 38px;
+    font-size: 14px;
+  }
+  .pending-report-marker.is-failed img {
+    width: 25px;
+  }
+  .teamButton {
+    width: fit-content !important;
+  }
+  .teamWrapper .headingSec {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .taskDetailsInfo .heading2 {
+    font-size: 16px;
+  }
+  .editable-box {
+    padding: 10px;
+  }
+  .pdfsWrapper {
+    height: 100px;
+  }
+  .historyManagement_wrapper input {
+    height: 40px;
+  }
+  .asideText {
+    font-size: 14px;
+  }
+  .settings-content-container .content-title {
+    font-size: 16px;
+    margin-bottom: 8px !important;
+    margin-top: 10px !important;
+  }
+  .settings-content-container .para {
+    font-size: 14px;
+  }
+  .settings-content-container {
+    padding: 20px;
+  }
+  .banner-img {
+    height: 100px;
+  }
+  .profileWrapper .profile-pic-container {
+    width: 75px;
+    height: 75px;
+    left: 10px;
+    bottom: -35px;
+  }
+  .profile-actions .cta {
+    height: 35px !important;
+    padding: 15px;
+    font-size: 12px;
+  }
+  .profile-content .heading2 {
+    font-size: 14px;
+  }
+  .profile-content {
+    padding: 4px;
+    padding-top: 3.6rem;
+  }
+  .profile-img-main {
+    width: 100px;
+    height: 100px;
+  }
+  .imageUpload img {
+    width: 20px;
+  }
+  .profile-img-main .imageUpload {
+    top: 28px;
+    right: 28px;
+  }
+  .structural-itmes p {
+    font-size: 14px;
+  }
+  .inspection-templates-wrap span.structural-itmes p {
+    gap: 4px;
+  }
+  .cta {
+    font-size: 14px;
+    height: 42px;
+  }
+  .pending-report-item {
+    padding: 10px;
+  }
+  .need-review-shell .pending-report-meta-item span {
+    font-size: 12px;
+  }
+  .mainWrapper {
+    padding: 10px;
+  }
+  .need-review-voice {
+    width: 18px;
+  }
+  .need-review-evidence-tile {
+    width: 50px;
+    height: 50px;
+  }
+  .new-template-page .sectionTitleInputX9,
+  .new-template-page .templateTitleInputX9 {
+    font-size: 14px;
+  }
+  .pdfIcon {
+    height: 60px;
+  }
+  .bluePara {
+    font-size: 12px;
+  }
+  .pm-container .cta {
+    font-size: 12px;
+    height: 35px !important;
+  }
+  .btn-cta-open {
+    font-size: 12px;
+    height: 35px !important;
+  }
+  .btn-cta-closed {
+    font-size: 12px;
+    height: 35px !important;
+  }
+  .employeeDetailsLeft h6 {
+    font-size: 14px;
+  }
+  .expDate {
+    font-size: 12px;
+  }
+}
+@media (max-width: 426px) {
+  .menuSect {
+    height: 35px;
+    width: 35px;
+  }
+  .custom-pm-table thead th {
+    font-size: 14px;
+  }
+  .header_right button {
+    width: 35px;
+    height: 35px;
+  }
+  .header__content {
+    height: 65px;
+  }
+  .need-review-responsible-pill {
+    font-size: 12px;
+  }
+  .loginField input {
+    font-size: 14px;
+  }
+  .para {
+    font-size: 14px;
+  }
+  .authHeading {
+    font-size: 22px;
+  }
+  .authForm {
+    padding: 15px;
+  }
+  .footer-links {
+    font-size: 14px;
+  }
+  .authLink {
+    font-size: 14px;
+  }
+  .employeeDetailsLeft {
+    padding: 5px;
+  }
+  .employeeImageMain div {
+    width: 70px;
+    height: 70px;
+  }
+  .employeeDetailsInfoMain p {
+    font-size: 14px;}
+  .link {
+    font-size: 14px;
+  }
+  .checkInput label {
+    font-size: 14px;
+  }
+  .backBtn {
+    width: 35px !important;
+    height: 35px !important;
+  }
+  .heading2 {
+    font-size: 18px;
+  }
+  .deleteIcon img {
+    width: 15px;
+    height: 15px;
+  }
+  .otp-inputs input {
+    height: 40px;
+    width: 40px;
+  }
+  .loginField input {
+    height: 45px;
+  }
+  .loginField textarea {
+    font-size: 14px;
+  }
+  .loginField select {
+    font-size: 14px;
+    height: 48px;
+  }
+  .notification-modal {
+    right: -85px;
+  }
+  .heading {
+    font-size: 18px;
+  }
+  .modal-title {
+    font-size: 20px !important;
+  }
+  .personImg img {
+    width: 60px;
+    height: 60px;
+  }
+  .employeeImage img {
+    width: 50px;
+    height: 50px;
+  }
+  .title {
+    font-size: 16px;
+  }
+  .chatHeader {
+    font-size: 18px;
+  }
+  .chatBody {
+    padding: 10px;
+  }
+  .statCard {
+    width: 45%;
+  }
+  .statCard .statTitle {
+    font-size: 12px;
+  }
+  .statCard .statNumber {
+    font-size: 18px;
+  }
+  .taskDetailsInfo .heading2 {
+    font-size: 14px;
+  }
+  .title-input {
+    font-size: 18px;
+  }
+  .logoutCard .title {
+    font-size: 14px;
+  }
+  .description-textarea {
+    font-size: 14px;
+  }
+  .logoutCard .cta {
+    height: 42px;
+    font-size: 14px;
+  }
+  .logImage {
+    width: 85px;
+    height: 85px;
+  }
+  .logImage img {
+    width: 25px !important;
+  }
+  .logoutCard {
+    padding: 20px 10px;
+  }
+  .title2 {
+    font-size: 14px;
+  }
+  .settings-content-container {
+    padding: 10px;
+  }
+  .profile-content .para {
+    font-size: 12px;
+  }
+  .detail-label {
+    font-size: 12px;
+  }
+  .profile-actions .cta {
+    padding: 10px;
+  }
+  .headingSec {
+    gap: 8px;
+  }
+  .structural-cold-box h3 {
+    font-size: 14px;
+  }
+  .structural-itmes p {
+    font-size: 12px;
+  }
+  .cta {
+    font-size: 12px;
+    height: 38px;
+  }
+  .pending-report-status-badge {
+    width: 23px;
+    height: 23px;
+  }
+  .pending-report-status-badge img {
+    width: 12px;
+    height: 12px;
+  }
+  .reportBox .cta {
+    height: 35px;
+    font-size: 12px;
+  }
+  .taskEmployeeDropdownTrigger {
+    min-height: 56px;
+    font-size: 16px;
+    padding: 0 14px;
+  }
+  .taskEmployeeSelect {
+    padding: 10px 12px;
+  }
+  .taskEmployeeSelect .employeeImage img {
+    width: 38px;
+    height: 38px;
+  }
+  .taskEmployeeSelect .employeeImage .name {
+    font-size: 15px;
+  }
+  .taskEmployeeCheck .form-check-input {
+    width: 24px;
+    height: 24px;
+    border-radius: 8px !important;
+  }
+}

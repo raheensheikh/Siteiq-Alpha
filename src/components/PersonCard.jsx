@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { images } from "../assets/images";
 
 const PersonCard = ({
@@ -8,6 +9,8 @@ const PersonCard = ({
   designation = "Project Manager",
   showButton = true,
   buttonText = "Assign",
+  buttonRoute,
+  onClick,
 }) => {
   return (
     <div className="personCard">
@@ -27,7 +30,11 @@ const PersonCard = ({
           <p className="para mb-0">{designation}</p>
         </div>
 
-        {showButton && <button className="cta">{buttonText}</button>}
+        {showButton && (
+          onClick ? <button className="cta" onClick={onClick}>{buttonText}</button> :
+          buttonRoute ? <Link to={buttonRoute} className="cta">{buttonText}</Link> :
+          <button className="cta">{buttonText}</button>
+        )}
       </div>
     </div>
   );
